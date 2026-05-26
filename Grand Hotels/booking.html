@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Hotelsng - Secure Reservation</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-header">
+            <h1>Grand Hotelsng</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="categories.html">Hotel Categories</a></li>
+                <li><a href="rooms.html">Room Details</a></li>
+                <li><a href="booking.html">Reservation</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="info-section">
+            <h2>Secure Your Reservation</h2>
+            <div class="content-box reservation-container">
+                <form id="finalBookingForm">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="hotelType">Hotel Category:</label>
+                            <select id="hotelType">
+                                <option value="luxury">Luxury Hotel</option>
+                                <option value="business">Business Hotel</option>
+                                <option value="family">Family Hotel</option>
+                                <option value="budget">Budget Hotel</option>
+                                <option value="beach">Beach Resort</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="roomType">Select Room Type:</label>
+                            <select id="roomType">
+                                <option value="350">Royal Suite ($350/night)</option>
+                                <option value="250">Executive Room ($250/night)</option>
+                                <option value="150">Standard Room ($150/night)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="checkIn">Check-in Date:</label>
+                            <input type="date" id="checkIn" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="nights">Number of Nights:</label>
+                            <input type="number" id="nights" min="1" value="1">
+                        </div>
+                    </div>
+
+                    <div class="calculation-area">
+                        <button type="button" class="btn" onclick="processBooking()">Calculate & Confirm</button>
+                        <div class="total-box">
+                            <h3>Estimated Total: <span id="finalPrice">$0</span></h3>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Grand Hotelsng. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

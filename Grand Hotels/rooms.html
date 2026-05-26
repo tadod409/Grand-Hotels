@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Hotelsng - Rooms & Reservation</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-header">
+            <h1>Grand Hotelsng</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="categories.html">Hotel Categories</a></li>
+                <li><a href="rooms.html">Room Details</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="info-section">
+            <h2>Room Details & Reservation</h2>
+            <p style="text-align: center; margin-bottom: 40px;">Select your ideal room and calculate your stay cost instantly.</p>
+            
+            <div class="rooms-container">
+                
+                <div class="room-card">
+                    <img src="images/ATR-Panoramic-Penthouse-Living-Room-View.webp" alt="Royal Suite">
+                    <div class="room-details">
+                        <h3>The Royal Suite</h3>
+                        <p><strong>Description:</strong> A breathtaking suite offering panoramic ocean views and supreme comfort.</p>
+                        <ul class="features-list">
+                            <li>King-size bed</li>
+                            <li>Private Jacuzzi</li>
+                            <li>Free High-Speed Wi-Fi</li>
+                            <li>24/7 Room Service</li>
+                        </ul>
+                        <p class="price">Price: <strong>$350</strong> / night</p>
+                    </div>
+                </div>
+
+                <div class="room-card">
+                    <img src="images/ATR-Guestroom-Balcony-Palm-View.webp" alt="Deluxe Room">
+                    <div class="room-details">
+                        <h3>Deluxe City View</h3>
+                        <p><strong>Description:</strong> Elegant and spacious room in the heart of the city, perfect for business or leisure.</p>
+                        <ul class="features-list">
+                            <li>Queen-size bed</li>
+                            <li>Work Desk</li>
+                            <li>Free Wi-Fi</li>
+                            <li>Access to Gym</li>
+                        </ul>
+                        <p class="price">Price: <strong>$150</strong> / night</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="reservation-section content-box">
+            <h2>Book Your Stay</h2>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label for="roomSelect">Select Room:</label>
+                    <select id="roomSelect">
+                        <option value="350">The Royal Suite - $350/night</option>
+                        <option value="150">Deluxe City View - $150/night</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="nightsCount">Number of Nights:</label>
+                    <input type="number" id="nightsCount" min="1" value="1">
+                </div>
+
+                <button type="button" class="btn" onclick="calculateTotal()">Calculate Total Price</button>
+            </form>
+
+            <div class="total-display">
+                <h3>Total Price: <span id="totalPriceResult">$0</span></h3>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Grand Hotelsng. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
